@@ -1,0 +1,16 @@
+# Data
+training_data/
+CROHME/
+aida/
+data/
+mathwriting-2024/
+temp_data/
+
+# Virtual Environment
+
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+share/
+__pycache__/
